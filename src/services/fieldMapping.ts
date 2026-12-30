@@ -10,7 +10,7 @@ export function isDocumentInput(key: string): boolean {
   const normalized = normalizeField(key);
   return !['acompanado_de_cedula', 'acompanado_de_copia_de_cedula_o_pasaporte_del_arrendatario',
     'recibo_de_servicio', 'recibo_de_servicios', 'luz,_agua,_cable_e_internet',
-    '$100', '$_100', 'b/.100.00'].includes(normalized);
+    '$100', '$_100', 'b/.100.00', 'te', 'la', 'snm', 'ruex', 'css'].includes(normalized);
 }
 
 export function withDocumentInputs(template: Template): Template {

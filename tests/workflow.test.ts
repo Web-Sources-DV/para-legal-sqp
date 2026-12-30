@@ -147,7 +147,7 @@ test('renaming an arbitrary ZIP to docx does not create a usable Word template',
 
 
 test('fixed template phrases are excluded from new and saved fields without changing Word text', async () => {
-  const fixed = ['(acompañado de cédula)', '[Recibo de servicio]', '($100)', '{{ACOMPAÑADO_DE_CEDULA}}', '{recibo_de_servicios}', '($ 100)', '(acompañado de copia de cédula o pasaporte del arrendatario)', '(Luz, agua, Cable e Internet)', '(B/.100.00)'];
+  const fixed = ['(acompañado de cédula)', '[Recibo de servicio]', '($100)', '{{ACOMPAÑADO_DE_CEDULA}}', '{recibo_de_servicios}', '($ 100)', '(acompañado de copia de cédula o pasaporte del arrendatario)', '(Luz, agua, Cable e Internet)', '(B/.100.00)', '(TE)', '(la)', '(SNM)', '(RUEX)', '(CSS)'];
   const xml = `<w:document><w:body><w:p><w:r><w:t xml:space="preserve">{{nombre}} {{referencia_interna}} ${fixed.join(' ')}</w:t></w:r></w:p></w:body></w:document>`;
   const zip = new PizZip();
   zip.file('word/document.xml', xml);
